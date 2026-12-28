@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private and external datasets
+data/raw/
+data/processed/
+
+# Generated databases
+chroma_db/
+*.db
+*.sqlite3
+
+# Model weights and caches
+models/
+.cache/
+
+# Generated reports
+reports/
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
