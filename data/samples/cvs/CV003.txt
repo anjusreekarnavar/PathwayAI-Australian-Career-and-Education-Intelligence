@@ -1,0 +1,15 @@
+Daniel Wilson
+
+Bachelor of Mechanical Engineering
+Example Engineering College
+2015 - 2019
+
+Mechanical Engineer
+Example Manufacturing
+2020 to 2024
+
+Performed engineering simulations.
+Automated engineering calculations using Python.
+
+SKILLS
+MATLAB, AutoCAD, Python, Excel

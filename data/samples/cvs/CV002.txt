@@ -1,0 +1,25 @@
+Priya Morgan
+
+EDUCATION
+Master of Information Technology
+Example Institute
+2020 - 2022
+
+Bachelor of Computer Applications
+Example College
+2016 - 2019
+
+EMPLOYMENT
+
+Senior Software Engineer
+Example Digital
+2024-01 to Present
+Designed REST APIs.
+
+Software Engineer
+Example Solutions
+2022-01 to 2023-12
+Developed backend services.
+
+TECHNICAL SKILLS
+Python, Java, FastAPI, PostgreSQL, Kubernetes

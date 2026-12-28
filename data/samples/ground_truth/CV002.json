@@ -1,0 +1,69 @@
+{
+    "full_name": "Priya Morgan",
+    "education": [
+        {
+            "qualification": "Master of Information Technology",
+            "field_of_study": "Information Technology",
+            "institution": "Example Institute",
+            "country": null,
+            "start_year": 2020,
+            "end_year": 2022
+        },
+        {
+            "qualification": "Bachelor of Computer Applications",
+            "field_of_study": "Computer Applications",
+            "institution": "Example College",
+            "country": null,
+            "start_year": 2016,
+            "end_year": 2019
+        }
+    ],
+    "work_experience": [
+        {
+            "job_title": "Senior Software Engineer",
+            "organisation": "Example Digital",
+            "start_date": "2024-01",
+            "end_date": "Present",
+            "responsibilities": [
+                "Designed REST APIs"
+            ]
+        },
+        {
+            "job_title": "Software Engineer",
+            "organisation": "Example Solutions",
+            "start_date": "2022-01",
+            "end_date": "2023-12",
+            "responsibilities": [
+                "Developed backend services"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "name": "Python",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Java",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "FastAPI",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "PostgreSQL",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Kubernetes",
+            "category": null,
+            "evidence": null
+        }
+    ],
+    "certifications": []
+}

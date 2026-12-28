@@ -1,0 +1,48 @@
+{
+    "full_name": "Daniel Wilson",
+    "education": [
+        {
+            "qualification": "Bachelor of Mechanical Engineering",
+            "field_of_study": "Mechanical Engineering",
+            "institution": "Example Engineering College",
+            "country": null,
+            "start_year": 2015,
+            "end_year": 2019
+        }
+    ],
+    "work_experience": [
+        {
+            "job_title": "Mechanical Engineer",
+            "organisation": "Example Manufacturing",
+            "start_date": "2020",
+            "end_date": "2024",
+            "responsibilities": [
+                "Performed engineering simulations",
+                "Automated engineering calculations using Python"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "name": "MATLAB",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "AutoCAD",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Python",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Excel",
+            "category": null,
+            "evidence": null
+        }
+    ],
+    "certifications": []
+}

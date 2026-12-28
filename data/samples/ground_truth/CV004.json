@@ -1,0 +1,42 @@
+{
+    "full_name": "Emily Chen",
+    "education": [
+        {
+            "qualification": "Bachelor of Information Technology",
+            "field_of_study": "Information Technology",
+            "institution": "Example University",
+            "country": null,
+            "start_year": 2023,
+            "end_year": 2026
+        }
+    ],
+    "work_experience": [],
+    "skills": [
+        {
+            "name": "Python",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Flask",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "HTML",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "CSS",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Git",
+            "category": null,
+            "evidence": null
+        }
+    ],
+    "certifications": []
+}
