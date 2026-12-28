@@ -1,11 +1,20 @@
 from pathlib import Path
 
-from ollama import Client
+import httpx
+
+from ollama import Client, ResponseError
+from pydantic import ValidationError
 
 from app.schemas.student import StudentProfile
 
 from app.ingestion.document_parser import (
     parse_document
+)
+
+from app.core.exceptions import (
+    LLMConnectionError,
+    LLMResponseError,
+    ProfileValidationError
 )
 SYSTEM_PROMPT = """
 You are an information extraction assistant.
@@ -27,7 +36,8 @@ Follow these rules:
 9. Return information matching the supplied schema.
 """
 client = Client(
-    host="http://localhost:11434"
+    host="http://localhost:11434",
+    timeout=120.0
 )
 def extract_student_profile(
     cv_text: str,
@@ -35,41 +45,74 @@ def extract_student_profile(
 ) -> StudentProfile:
 
     if not cv_text.strip():
+        raise ValueError("CV text cannot be empty")
 
-        raise ValueError(
-            "CV text cannot be empty"
+    try:
+
+        response = client.chat(
+            model=model,
+
+            messages=[
+                {
+                    "role": "system",
+                    "content": SYSTEM_PROMPT
+                },
+                {
+                    "role": "user",
+                    "content": (
+                        "Extract the student profile "
+                        "from the following CV:\n\n"
+                        f"<cv>\n{cv_text}\n</cv>"
+                    )
+                }
+            ],
+
+            format=StudentProfile.model_json_schema(),
+
+            options={
+                "temperature": 0
+            },
+
+            stream=False
         )
 
-    response = client.chat(
-        model=model,
+    except (ConnectionError, httpx.ConnectError) as error:
 
-        messages=[
-            {
-                "role": "system",
-                "content": SYSTEM_PROMPT
-            },
-            {
-                "role": "user",
-                "content": (
-                    "Extract the student profile "
-                    "from the following CV:\n\n"
-                    f"<cv>\n{cv_text}\n</cv>"
-                )
-            }
-        ],
+        raise LLMConnectionError(
+            "Unable to connect to Ollama"
+        ) from error
 
-        format=StudentProfile.model_json_schema(),
+    except httpx.TimeoutException as error:
 
-        options={
-            "temperature": 0
-        },
+        raise LLMConnectionError(
+            "Ollama request timed out"
+        ) from error
 
-        stream=False
-    )
+    except ResponseError as error:
 
-    profile = StudentProfile.model_validate_json(
-        response.message.content
-    )
+        raise LLMResponseError(
+            f"Ollama request failed: {error}"
+        ) from error
+
+    content = response.message.content
+
+    if not content or not content.strip():
+
+        raise LLMResponseError(
+            "Ollama returned an empty response"
+        )
+
+    try:
+
+        profile = StudentProfile.model_validate_json(
+            content
+        )
+
+    except ValidationError as error:
+
+        raise ProfileValidationError(
+            "LLM output does not match StudentProfile schema"
+        ) from error
 
     return profile
 def extract_profile_from_file(

@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 
 class Education(BaseModel):
@@ -8,6 +8,20 @@ class Education(BaseModel):
     country: str | None = None
     start_year: int | None = None
     end_year: int | None = None
+    @model_validator(mode="after")
+    def validate_years(self):
+
+        if (
+        self.start_year is not None
+        and self.end_year is not None
+        and self.end_year < self.start_year
+        ):
+
+            raise ValueError(
+            "End year cannot be earlier than start year"
+        )
+
+        return self
 
 
 class WorkExperience(BaseModel):
