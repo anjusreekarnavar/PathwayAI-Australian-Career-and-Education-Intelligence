@@ -1,0 +1,22 @@
+Alex Taylor
+
+EDUCATION
+Bachelor of Computer Science
+Example University, Australia
+2018 - 2021
+
+WORK EXPERIENCE
+Software Developer
+Example Technologies
+2022 - 2024
+
+Developed Python applications.
+Managed SQL databases.
+Deployed applications using Docker.
+
+TECHNICAL SKILLS
+Python, SQL, Docker, Git, Linux
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner
+2024
