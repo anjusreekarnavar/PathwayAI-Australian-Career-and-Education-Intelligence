@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from time import perf_counter
 from collections import defaultdict
+import argparse
 
 from app.schemas.student import StudentProfile
 
@@ -24,8 +25,8 @@ GROUND_TRUTH_DIR = Path(
 
 REPORT_DIR = Path("reports")
 
-MODEL = "qwen2.5:3b"
-def main():
+
+def main(model: str):
 
     cv_files = sorted(CV_DIR.glob("*.txt"))
 
@@ -55,7 +56,8 @@ def main():
 
         predicted = extract_profile_from_file(
             file_path=cv_path,
-            model=MODEL
+            model=model
+
         )
 
         latency = perf_counter() - start
@@ -102,7 +104,7 @@ def main():
         sum(latencies) / len(latencies)
     )
     report = {
-        "model": MODEL,
+        "model": model,
         "total_samples": len(sample_results),
         "average_latency_seconds": average_latency,
         "overall_metrics": overall_metrics,
@@ -115,9 +117,12 @@ def main():
         exist_ok=True
     )
 
+    safe_model_name = model.replace(":", "_").replace("/", "_")
+
     report_path = (
-        REPORT_DIR / "cv_extraction_report.json"
-    )
+    REPORT_DIR /
+    f"cv_extraction_{safe_model_name}.json"
+)
 
     report_path.write_text(
         json.dumps(report, indent=4),
@@ -127,7 +132,7 @@ def main():
     print("\nEvaluation Summary")
 
     print(json.dumps({
-        "model": MODEL,
+        "model": model,
         "total_samples": len(sample_results),
         "average_latency_seconds": average_latency,
         "overall_metrics": overall_metrics,
@@ -137,4 +142,18 @@ def main():
     print(f"\nReport saved to: {report_path}")
 
 if __name__ == "__main__":
-    main()
+
+    parser = argparse.ArgumentParser(
+        description="Benchmark CV extraction models"
+    )
+
+    parser.add_argument(
+        "--model",
+        type=str,
+        default="qwen2.5:3b",
+        help="Ollama model to evaluate"
+    )
+
+    args = parser.parse_args()
+
+    main(model=args.model)
