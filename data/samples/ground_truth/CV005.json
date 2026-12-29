@@ -1,0 +1,48 @@
+{
+    "full_name": "Sam Roberts",
+    "education": [
+        {
+            "qualification": "Diploma of Information Technology",
+            "field_of_study": "Information Technology",
+            "institution": null,
+            "country": null,
+            "start_year": null,
+            "end_year": null
+        }
+    ],
+    "work_experience": [
+        {
+            "job_title": "Data Analyst",
+            "organisation": "Example Analytics",
+            "start_date": null,
+            "end_date": null,
+            "responsibilities": [
+                "Created business dashboards",
+                "Analysed customer datasets"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "name": "SQL",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Power BI",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Excel",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Python",
+            "category": null,
+            "evidence": null
+        }
+    ],
+    "certifications": []
+}

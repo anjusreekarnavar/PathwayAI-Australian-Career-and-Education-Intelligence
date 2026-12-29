@@ -1,0 +1,49 @@
+{
+    "full_name": "Alex Taylor",
+    "education": [
+        {
+            "qualification": "Bachelor of Computer Science",
+            "field_of_study": "Computer Science",
+            "institution": "Example University",
+            "country": "Australia",
+            "start_year": 2018,
+            "end_year": 2021
+        }
+    ],
+    "work_experience": [
+        {
+            "job_title": "Software Developer",
+            "organisation": "Example Technologies",
+            "start_date": "2022-01",
+            "end_date": "2024-12",
+            "responsibilities": [
+                "Developed Python applications",
+                "Managed SQL databases"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "name": "Python",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "SQL",
+            "category": null,
+            "evidence": null
+        },
+        {
+            "name": "Docker",
+            "category": null,
+            "evidence": null
+        }
+    ],
+    "certifications": [
+        {
+            "name": "AWS Certified Cloud Practitioner",
+            "issuing_organisation": null,
+            "year": 2024
+        }
+    ]
+}

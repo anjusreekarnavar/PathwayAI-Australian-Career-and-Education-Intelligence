@@ -1,0 +1,12 @@
+Emily Chen
+
+EDUCATION
+Bachelor of Information Technology
+Example University
+2023 - 2026
+
+ACADEMIC PROJECTS
+Developed a web application using Python and Flask.
+
+SKILLS
+Python, Flask, HTML, CSS, Git
