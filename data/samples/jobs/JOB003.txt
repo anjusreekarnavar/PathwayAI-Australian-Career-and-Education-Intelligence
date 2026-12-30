@@ -1,0 +1,27 @@
+MLOps Engineer
+Example Cloud Systems
+Melbourne, Victoria
+
+Full-time, remote position.
+
+Required qualifications:
+Bachelor's degree in Information Technology
+or equivalent professional experience.
+
+Required experience:
+Minimum 4 years of infrastructure experience.
+
+Required skills:
+Docker, Kubernetes, Terraform, Python and AWS.
+
+Desirable skills:
+MLflow, Kubeflow and Prometheus.
+
+Desirable certifications:
+Certified Kubernetes Administrator (CKA),
+issued by the Linux Foundation.
+
+Responsibilities:
+- Automate machine learning deployments.
+- Maintain Kubernetes infrastructure.
+- Monitor production ML systems.

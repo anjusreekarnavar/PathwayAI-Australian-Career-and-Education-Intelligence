@@ -1,0 +1,72 @@
+{
+    "job_title": "AI Engineer",
+    "company": "Example Government Solutions",
+    "location": "Canberra, Australian Capital Territory",
+    "employment_type": "contract",
+    "work_arrangement": "hybrid",
+    "salary": {
+        "minimum": 900.0,
+        "maximum": 1100.0,
+        "currency": "AUD",
+        "period": "day",
+        "includes_superannuation": null
+    },
+    "education_requirements": [],
+    "experience_requirements": [
+        {
+            "description": "Generative AI experience",
+            "minimum_years": 2.0,
+            "maximum_years": null,
+            "requirement_level": "required"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Python",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "LangChain",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "RAG",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "FastAPI",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "LangGraph",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        },
+        {
+            "name": "PostgreSQL",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        }
+    ],
+    "certifications": [],
+    "responsibilities": [
+        "Develop agentic AI applications",
+        "Implement retrieval pipelines",
+        "Evaluate LLM performance"
+    ],
+    "other_requirements": [
+        "Australian citizenship",
+        "Current NV1 security clearance"
+    ],
+    "summary": null
+}

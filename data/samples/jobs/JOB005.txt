@@ -1,0 +1,19 @@
+Software Engineer
+Example Software Solutions
+Perth, Western Australia
+
+Full-time position.
+
+Technologies:
+Python, JavaScript, Git and PostgreSQL.
+
+Relevant software development experience
+is required.
+
+Desirable skills:
+Docker and React.
+
+Responsibilities:
+- Develop software applications.
+- Maintain backend services.
+- Participate in code reviews.

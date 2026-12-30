@@ -1,0 +1,25 @@
+AI Engineer
+Example Government Solutions
+Canberra, Australian Capital Territory
+
+Contract, hybrid position.
+
+Rate: AUD 900–1100 per day.
+
+Required experience:
+Minimum 2 years of generative AI experience.
+
+Required skills:
+Python, LangChain, RAG and FastAPI.
+
+Desirable skills:
+LangGraph and PostgreSQL.
+
+Additional mandatory requirements:
+- Australian citizenship.
+- Current NV1 security clearance.
+
+Responsibilities:
+- Develop agentic AI applications.
+- Implement retrieval pipelines.
+- Evaluate LLM performance.

@@ -1,0 +1,63 @@
+{
+    "job_title": "Software Engineer",
+    "company": "Example Software Solutions",
+    "location": "Perth, Western Australia",
+    "employment_type": "full_time",
+    "work_arrangement": "unspecified",
+    "salary": null,
+    "education_requirements": [],
+    "experience_requirements": [
+        {
+            "description": "Software development experience",
+            "minimum_years": null,
+            "maximum_years": null,
+            "requirement_level": "required"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Python",
+            "category": null,
+            "requirement_level": "unspecified",
+            "evidence": null
+        },
+        {
+            "name": "JavaScript",
+            "category": null,
+            "requirement_level": "unspecified",
+            "evidence": null
+        },
+        {
+            "name": "Git",
+            "category": null,
+            "requirement_level": "unspecified",
+            "evidence": null
+        },
+        {
+            "name": "PostgreSQL",
+            "category": null,
+            "requirement_level": "unspecified",
+            "evidence": null
+        },
+        {
+            "name": "Docker",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        },
+        {
+            "name": "React",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        }
+    ],
+    "certifications": [],
+    "responsibilities": [
+        "Develop software applications",
+        "Maintain backend services",
+        "Participate in code reviews"
+    ],
+    "other_requirements": [],
+    "summary": null
+}

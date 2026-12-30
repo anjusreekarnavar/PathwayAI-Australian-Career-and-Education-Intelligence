@@ -1,0 +1,88 @@
+{
+    "job_title": "MLOps Engineer",
+    "company": "Example Cloud Systems",
+    "location": "Melbourne, Victoria",
+    "employment_type": "full_time",
+    "work_arrangement": "remote",
+    "salary": null,
+    "education_requirements": [
+        {
+            "qualification": "Bachelor's degree",
+            "field_of_study": "Information Technology",
+            "requirement_level": "required",
+            "equivalent_experience_accepted": true
+        }
+    ],
+    "experience_requirements": [
+        {
+            "description": "Infrastructure experience",
+            "minimum_years": 4.0,
+            "maximum_years": null,
+            "requirement_level": "required"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Docker",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "Kubernetes",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "Terraform",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "Python",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "AWS",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "MLflow",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        },
+        {
+            "name": "Kubeflow",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        },
+        {
+            "name": "Prometheus",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        }
+    ],
+    "certifications": [
+        {
+            "name": "Certified Kubernetes Administrator (CKA)",
+            "issuing_organisation": "Linux Foundation",
+            "requirement_level": "desirable"
+        }
+    ],
+    "responsibilities": [
+        "Automate machine learning deployments",
+        "Maintain Kubernetes infrastructure",
+        "Monitor production ML systems"
+    ],
+    "other_requirements": [],
+    "summary": null
+}
