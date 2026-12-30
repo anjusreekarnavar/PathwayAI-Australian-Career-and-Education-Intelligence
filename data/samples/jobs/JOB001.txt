@@ -1,0 +1,24 @@
+Machine Learning Engineer
+Example AI Technologies
+Brisbane, Queensland
+
+Full-time, hybrid position.
+
+Salary: AUD 120,000–150,000 per year plus superannuation.
+
+Required qualifications:
+Bachelor's degree in Computer Science.
+
+Required experience:
+Minimum 3 years of machine learning experience.
+
+Required skills:
+Python, PyTorch, SQL and Docker.
+
+Desirable skills:
+Kubernetes, AWS and MLflow.
+
+Responsibilities:
+- Develop machine learning models.
+- Deploy inference pipelines.
+- Monitor model performance.

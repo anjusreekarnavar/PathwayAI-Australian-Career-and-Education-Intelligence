@@ -1,0 +1,76 @@
+{
+    "job_title": "Data Scientist",
+    "company": "Example Analytics",
+    "location": "Sydney, New South Wales",
+    "employment_type": "full_time",
+    "work_arrangement": "onsite",
+    "salary": {
+        "minimum": 110000.0,
+        "maximum": 140000.0,
+        "currency": "AUD",
+        "period": "year",
+        "includes_superannuation": true
+    },
+    "education_requirements": [
+        {
+            "qualification": "Master's degree",
+            "field_of_study": "Statistics",
+            "requirement_level": "required",
+            "equivalent_experience_accepted": null
+        }
+    ],
+    "experience_requirements": [
+        {
+            "description": "Data science experience",
+            "minimum_years": 2.0,
+            "maximum_years": 4.0,
+            "requirement_level": "required"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Python",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "R",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "SQL",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "Scikit-learn",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "TensorFlow",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        },
+        {
+            "name": "Power BI",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        }
+    ],
+    "certifications": [],
+    "responsibilities": [
+        "Develop predictive models",
+        "Perform statistical analysis",
+        "Communicate analytical findings"
+    ],
+    "other_requirements": [],
+    "summary": null
+}

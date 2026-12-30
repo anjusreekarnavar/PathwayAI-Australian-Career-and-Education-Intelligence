@@ -1,0 +1,25 @@
+Data Scientist
+Example Analytics
+Sydney, New South Wales
+
+Full-time, onsite position.
+
+Salary: AUD 110,000–140,000 per year
+inclusive of superannuation.
+
+Required qualifications:
+Master's degree in Statistics.
+
+Required experience:
+2–4 years of data science experience.
+
+Required skills:
+Python, R, SQL and Scikit-learn.
+
+Desirable skills:
+TensorFlow and Power BI.
+
+Responsibilities:
+- Develop predictive models.
+- Perform statistical analysis.
+- Communicate analytical findings.

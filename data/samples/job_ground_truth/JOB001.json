@@ -1,0 +1,82 @@
+{
+    "job_title": "Machine Learning Engineer",
+    "company": "Example AI Technologies",
+    "location": "Brisbane, Queensland",
+    "employment_type": "full_time",
+    "work_arrangement": "hybrid",
+    "salary": {
+        "minimum": 120000.0,
+        "maximum": 150000.0,
+        "currency": "AUD",
+        "period": "year",
+        "includes_superannuation": false
+    },
+    "education_requirements": [
+        {
+            "qualification": "Bachelor's degree",
+            "field_of_study": "Computer Science",
+            "requirement_level": "required",
+            "equivalent_experience_accepted": null
+        }
+    ],
+    "experience_requirements": [
+        {
+            "description": "Machine learning experience",
+            "minimum_years": 3.0,
+            "maximum_years": null,
+            "requirement_level": "required"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Python",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "PyTorch",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "SQL",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "Docker",
+            "category": null,
+            "requirement_level": "required",
+            "evidence": null
+        },
+        {
+            "name": "Kubernetes",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        },
+        {
+            "name": "AWS",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        },
+        {
+            "name": "MLflow",
+            "category": null,
+            "requirement_level": "desirable",
+            "evidence": null
+        }
+    ],
+    "certifications": [],
+    "responsibilities": [
+        "Develop machine learning models",
+        "Deploy inference pipelines",
+        "Monitor model performance"
+    ],
+    "other_requirements": [],
+    "summary": null
+}
